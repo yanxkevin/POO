@@ -1,0 +1,15 @@
+1. O que é Programação Orientada a Objetos (POO)?
+O POO tem como foco a união e organização de dados e funções em único elemento, chamado Objeto 
+
+2. Quais as vantagens da POO em relação à programação estruturada?
+Maior  facilidade para reutilização de códigos
+maior adequação e adaptação
+
+3. Defina o conceito de objeto no paradigma POO
+Objeto é uma entidade de domínio para a interação ao sistema
+
+4. Explique os 4 principais fundamentos da POO
+Abstração: representação do objeto dentro do sistema
+Encapsulamento: Segurança dentro do programa
+Herança: Reuso do Código trazendo hierarquia aos objetos
+Polimorfismo: Utilizações Diferentes
